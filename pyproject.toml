@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recompete-radar"
+version = "0.1.0"
+description = "Federal contracts that must be competed again soon, with how the last competition went, from USAspending."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Grant Bardayan"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["govcon", "federal contracting", "recompete", "usaspending", "capture", "small business", "fpds"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.scripts]
+recompete = "recompete.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not network'"
+markers = ["network: calls the live USAspending API"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "UP"]
+ignore = ["UP007", "UP006", "UP035", "UP045", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/recompete/report.py" = ["E501"]
+"src/recompete/cli.py" = ["E501"]
+"tests/*" = ["E501"]

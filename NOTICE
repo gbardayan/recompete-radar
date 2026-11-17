@@ -1,0 +1,10 @@
+recompete-radar
+Copyright 2026 Grant Bardayan
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Data
+----
+Contract records and everything derived from them (docs/index.html, analysis/,
+tests/fixtures/) come from USAspending.gov (https://www.usaspending.gov), which
+republishes the Federal Procurement Data System. They are U.S. Government data.
