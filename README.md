@@ -1,6 +1,6 @@
 # recompete-radar
 
-[![ci](https://gh.hhj520.top/GITHUB_USER/recompete-radar/actions/workflows/ci.yml/badge.svg)](https://gh.hhj520.top/GITHUB_USER/recompete-radar/actions/workflows/ci.yml)
+[![ci](https://gh.hhj520.top/gbardayan/recompete-radar/actions/workflows/ci.yml/badge.svg)](https://gh.hhj520.top/gbardayan/recompete-radar/actions/workflows/ci.yml)
 
 Small businesses that sell to the federal government win most of their work when an existing contract runs out and has to be competed again. Finding those recompetes early is the core of government business development. recompete-radar finds them in USAspending's public contract data. For each contract coming due, it also shows how the last competition went: who holds it, how many offers came in, whether it was set aside, and whether only holders of a particular contract vehicle can bid. It also profiles how each contracting office buys.
 
@@ -9,7 +9,7 @@ Small businesses that sell to the federal government win most of their work when
   <img alt="Bar chart of the potential value of management consulting contracts reaching their last possible end date, by federal fiscal quarter from FY27 Q1 to FY28 Q3: $9.8B, $6.3B, $2.8B, $6.6B, $4.9B, $1.9B and $1.2B." src="docs/calendar-light.png">
 </picture>
 
-The full report is at [`docs/index.html`](docs/index.html) and published at https://GITHUB_USER.github.io/recompete-radar/. It has a fiscal-quarter calendar, a filterable list and office profiles.
+The full report is at [`docs/index.html`](docs/index.html) and published at https://gbardayan.github.io/recompete-radar/. It has a fiscal-quarter calendar, a filterable list and office profiles.
 
 ## Example: federal management consulting
 
